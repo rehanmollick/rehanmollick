@@ -1,7 +1,6 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5C2A00,50:BF5700,100:E8842B&height=190&section=header&text=Md%20Rehan%20Mollick&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Software%20Engineer%20%C2%B7%20CS%20%40%20UT%20Austin&descSize=18&descAlignY=55" alt="banner" />
-
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=17&duration=2800&pause=900&center=true&vCenter=true&width=620&color=58A6FF&lines=Software+Engineer+%40+BetterCampus;Building+client+apps+%40+IEX+Devs;Co-founder+%26+CTO+%40+Trevlyn;LLM+pipelines%2C+agents%2C+evals" alt="typing" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5C2A00,50:BF5700,100:E8842B&height=165&section=header&text=Md%20Rehan%20Mollick&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Software%20Engineer%20%C2%B7%20CS%20%40%20UT%20Austin&descSize=17&descAlignY=56" alt="banner" />
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=17&duration=2800&pause=900&center=true&vCenter=true&width=620&height=30&color=58A6FF&lines=Software+Engineer+%40+BetterCampus;Building+client+apps+%40+IEX+Devs;Co-founder+%26+CTO+%40+Trevlyn;LLM+pipelines%2C+agents%2C+evals" alt="typing" />
 </p>
 
 <p align="center">
@@ -9,15 +8,28 @@ I ship across the stack: browser extensions, backends, mobile apps, and real-tim
 Applied AI is where I go deepest: LLM pipelines, agents, RAG, and the evals and tests that make them hold up in production.
 </p>
 
----
-
-| | |
-|---|---|
-| **BetterCampus** <br/><sub>Software Engineer · Oct 2026 to now</sub> | Chrome extension used by **2M+ students**. **60 PRs merged so far**, across the whole product. |
-| **IEX Devs** <br/><sub>Software Engineer · dev agency</sub> | Client builds at a dev agency. Current: a **HIPAA-compliant mobile app** for a health client. |
-| **[Trevlyn](https://trevlyn.ai)** <br/><sub>Co-founder & CTO</sub> | Flood-risk score for any U.S. address from **6 federal datasets**. Sole engineer. |
-| **Freelance** <br/><sub>Client work</sub> | Real-time Twitch **chat-to-highlights** tool for a client. |
-| **Applied AI** <br/><sub>Across projects</sub> | An eval set that lifted an LLM scorer's recall from **17% to 30%**, a [6-agent pipeline](https://github.com/rehanmollick/quantforge), and a [RAG app on Modal GPUs](https://github.com/rehanmollick/NeuroDesignV2). |
+<table>
+<tr>
+<td><b><a href="https://bettercampus.com">BetterCampus</a></b><br/><sub>Software Engineer · Oct 2026 to now</sub></td>
+<td>Chrome extension used by <b>2M+ students</b>. <b>60 PRs merged so far</b>, across the whole product.</td>
+</tr>
+<tr>
+<td><b><a href="https://iexdevs.com">IEX Devs</a></b><br/><sub>Software Engineer</sub></td>
+<td>UT Austin dev org. Current build: a <b>HIPAA-compliant mobile app</b> for a health client.</td>
+</tr>
+<tr>
+<td><b><a href="https://trevlyn.ai">Trevlyn</a></b><br/><sub>Co-founder &amp; CTO</sub></td>
+<td>Flood-risk score for any U.S. address from <b>6 federal datasets</b>. Sole engineer.</td>
+</tr>
+<tr>
+<td><b>Freelance</b><br/><sub>Client work</sub></td>
+<td>Real-time Twitch <b>chat-to-highlights</b> tool for a client.</td>
+</tr>
+<tr>
+<td><b>Applied AI</b><br/><sub>Across projects</sub></td>
+<td>An eval set that lifted an LLM scorer's recall from <b>17% to 30%</b>, a <a href="https://github.com/rehanmollick/quantforge">6-agent pipeline</a>, and a <a href="https://github.com/rehanmollick/NeuroDesignV2">RAG app on Modal GPUs</a>.</td>
+</tr>
+</table>
 
 <h3 align="center">Wins</h3>
 
