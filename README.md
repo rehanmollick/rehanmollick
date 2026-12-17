@@ -9,32 +9,32 @@ Applied AI is where I go deepest: LLM pipelines, agents, RAG, and the evals and 
 </p>
 
 <table>
-<tr>
-<td><b><a href="https://bettercampus.com">BetterCampus</a></b><br/><sub>Software Engineer · Oct 2026 to now</sub></td>
-<td>Chrome extension used by <b>2M+ students</b>. <b>60 PRs merged so far</b>, across the whole product.</td>
-</tr>
-<tr>
-<td><b><a href="https://iexdevs.com">IEX Devs</a></b><br/><sub>Software Engineer</sub></td>
-<td>UT Austin dev org. Current build: a <b>HIPAA-compliant mobile app</b> for a health client.</td>
-</tr>
-<tr>
-<td><b><a href="https://trevlyn.ai">Trevlyn</a></b><br/><sub>Co-founder &amp; CTO</sub></td>
-<td>Flood-risk score for any U.S. address from <b>6 federal datasets</b>. Sole engineer.</td>
-</tr>
-<tr>
-<td><b>Freelance</b><br/><sub>Client work</sub></td>
-<td>Real-time Twitch <b>chat-to-highlights</b> tool for a client.</td>
-</tr>
-<tr>
-<td><b>Applied AI</b><br/><sub>Across projects</sub></td>
-<td>An eval set that lifted an LLM scorer's recall from <b>17% to 30%</b>, a <a href="https://github.com/rehanmollick/quantforge">6-agent pipeline</a>, and a <a href="https://github.com/rehanmollick/NeuroDesignV2">RAG app on Modal GPUs</a>.</td>
-</tr>
+<tr><td width="26%"><b><a href="https://bettercampus.com">BetterCampus</a></b><br/><sub>Software Engineer · Oct 2026 to now</sub></td><td>Chrome extension used by <b>2M+ students</b>. <b>60 PRs merged so far</b>, across the whole product.</td></tr>
+<tr><td><b><a href="https://iexdevs.com">IEX Devs</a></b><br/><sub>Software Engineer</sub></td><td>UT Austin student-run dev agency. Current build: a <b>HIPAA-compliant mobile app</b> for a health client.</td></tr>
+<tr><td><b><a href="https://trevlyn.ai">Trevlyn</a></b><br/><sub>Co-founder &amp; CTO</sub></td><td>Flood-risk score for any U.S. address from <b>6 federal datasets</b>. Sole engineer.</td></tr>
+<tr><td><b>Freelance</b><br/><sub>Client work</sub></td><td>Real-time Twitch <b>chat-to-highlights</b> tool for a client.</td></tr>
+<tr><td><b>Applied AI</b><br/><sub>Across projects</sub></td><td>An eval set that lifted an LLM scorer's recall from <b>17% to 30%</b>, a <a href="https://github.com/rehanmollick/quantforge">6-agent pipeline</a>, and a <a href="https://github.com/rehanmollick/NeuroDesignV2">RAG app on Modal GPUs</a>.</td></tr>
 </table>
 
-<p align="center">
-<sub><b>Stack:</b> TypeScript · Python · React · Next.js · FastAPI · Postgres · Supabase · Redis · Docker<br/>
-<b>AI:</b> Claude and Gemini APIs · RAG · eval sets · multi-agent pipelines · Modal GPUs</sub>
-</p>
+### 🚀 Projects
+
+<table>
+<tr><td width="26%"><b><a href="https://github.com/rehanmollick/her-baseline">Her Baseline</a></b><br/><sub><code>Next.js</code> <code>Python</code> <code>SQLite</code></sub></td><td>Postpartum monitoring from a wearable band. Personal <b>14-night baselines</b> across 5 signals, a raw PPG pipeline at <b>50 Hz</b>, two apps, tests in CI. <b>1st place</b>, Hack the Waveform.</td></tr>
+<tr><td><b><a href="https://github.com/rehanmollick/NeuroDesignV2">NeuroDesign</a></b><br/><sub><code>Modal GPU</code> <code>RAG</code> <code>Three.js</code></sub></td><td>Predicts brain response to a design: about <b>20,000 cortical activations</b> per image on a scale-to-zero GPU, with a RAG advisor. <b>Most Creative</b>, Claude Builder Club.</td></tr>
+<tr><td><b><a href="https://github.com/rehanmollick/karmen-playground">Karmen Playground</a></b><br/><sub><code>FastAPI</code> <code>Gemini</code> <code>NumPy</code></sub></td><td>Plain English in, a full construction schedule out, with <b>10,000-run Monte Carlo</b> deadline forecasting. Built unprompted for a YC team.</td></tr>
+<tr><td><b><a href="https://github.com/rehanmollick/quantforge">QuantForge</a></b><br/><sub><code>FastAPI</code> <code>Next.js</code> <code>Claude</code></sub></td><td>A <b>6-agent pipeline</b> that stress-tests a trading strategy against <b>200 synthetic market histories</b>.</td></tr>
+</table>
+
+### 🛠 Stack
+
+<table>
+<tr><td width="26%"><img src="https://skillicons.dev/icons?i=ts,react,nextjs&theme=dark" height="22" alt="" /><br/><b>TypeScript, React, Next.js</b></td><td>Daily driver. BetterCampus in production, and the front end of every project here.</td></tr>
+<tr><td><img src="https://skillicons.dev/icons?i=python,fastapi&theme=dark" height="22" alt="" /><br/><b>Python, FastAPI</b></td><td>Backends for Trevlyn, QuantForge and Karmen Playground. The scoring engine in Her Baseline.</td></tr>
+<tr><td><img src="https://skillicons.dev/icons?i=postgres,supabase,redis&theme=dark" height="22" alt="" /><br/><b>Postgres, Supabase, Redis</b></td><td>Trevlyn runs on PostGIS with background job queues. SQLite where local-first fits better.</td></tr>
+<tr><td><img src="https://skillicons.dev/icons?i=react,androidstudio&theme=dark" height="22" alt="" /><br/><b>React Native, mobile</b></td><td>A Bluetooth networking app, a native Android bridge in Java, and the IEX Devs client app.</td></tr>
+<tr><td><img src="https://skillicons.dev/icons?i=docker,cloudflare,githubactions&theme=dark" height="22" alt="" /><br/><b>Docker, Cloudflare, CI</b></td><td>Playwright and accessibility checks on every push. Serverless GPUs on Modal for model inference.</td></tr>
+<tr><td><b>AI tooling</b></td><td>Claude Code with custom skills, subagents and MCP servers. Claude and Gemini APIs, RAG, eval sets and agent pipelines in products.</td></tr>
+</table>
 
 <h3 align="center">Wins</h3>
 
