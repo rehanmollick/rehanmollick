@@ -1,5 +1,5 @@
 <p align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5C2A00,50:BF5700,100:E8842B&height=165&section=header&text=Md%20Rehan%20Mollick&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Software%20Engineer%20%C2%B7%20CS%20%40%20UT%20Austin&descSize=17&descAlignY=56" alt="banner" />
+<img width="100%" src="assets/banner.svg" alt="Md Rehan Mollick, Software Engineer, CS at UT Austin" />
 <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=17&duration=2800&pause=900&center=true&vCenter=true&width=620&height=30&color=58A6FF&lines=Software+Engineer+%40+BetterCampus;Building+client+apps+%40+IEX+Devs;Co-founder+%26+CTO+%40+Trevlyn;LLM+pipelines%2C+agents%2C+evals" alt="typing" />
 </p>
 
@@ -40,9 +40,7 @@ Applied AI is where I go deepest: LLM pipelines, agents, RAG, and the evals and 
 🍎 <b>Swift Student Challenge winner</b> · Apple
 </p>
 
-<p align="center">
-<b>Pinned repos are what I have been building lately.</b> More at <a href="https://rehanmd.tech">rehanmd.tech</a>
-</p>
+**Pinned repos are what I have been building lately.** More at [rehanmd.tech](https://rehanmd.tech)
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rehanmollick/rehanmollick/output/github-snake-dark.svg" />
