@@ -4,46 +4,26 @@
 </p>
 
 <p align="center">
-I ship across the stack: browser extensions, backends, mobile apps, and real-time systems.<br/>
-Applied AI is where I go deepest: LLM pipelines, agents, RAG, and the evals and tests that make them hold up in production.
+<b>Software Engineer</b> @ <a href="https://bettercampus.com">BetterCampus</a> (2M+ students) · <a href="https://iexdevs.com">IEX Devs</a> · Co-founder &amp; CTO @ <a href="https://trevlyn.ai">Trevlyn</a>
 </p>
 
-<table>
-<tr>
-<td><b><a href="https://bettercampus.com">BetterCampus</a></b><br/><sub>Software Engineer · Oct 2026 to now</sub></td>
-<td>Chrome extension used by <b>2M+ students</b>. <b>60 PRs merged so far</b>, across the whole product.</td>
-</tr>
-<tr>
-<td><b><a href="https://iexdevs.com">IEX Devs</a></b><br/><sub>Software Engineer</sub></td>
-<td>UT Austin dev org. Current build: a <b>HIPAA-compliant mobile app</b> for a health client.</td>
-</tr>
-<tr>
-<td><b><a href="https://trevlyn.ai">Trevlyn</a></b><br/><sub>Co-founder &amp; CTO</sub></td>
-<td>Flood-risk score for any U.S. address from <b>6 federal datasets</b>. Sole engineer.</td>
-</tr>
-<tr>
-<td><b>Freelance</b><br/><sub>Client work</sub></td>
-<td>Real-time Twitch <b>chat-to-highlights</b> tool for a client.</td>
-</tr>
-<tr>
-<td><b>Applied AI</b><br/><sub>Across projects</sub></td>
-<td>An eval set that lifted an LLM scorer's recall from <b>17% to 30%</b>, a <a href="https://github.com/rehanmollick/quantforge">6-agent pipeline</a>, and a <a href="https://github.com/rehanmollick/NeuroDesignV2">RAG app on Modal GPUs</a>.</td>
-</tr>
-</table>
+### How I build
 
-<sub><b>Stack:</b> TypeScript · Python · React · Next.js · FastAPI · Postgres · Supabase · Redis · Docker<br/>
-<b>AI:</b> Claude and Gemini APIs · RAG · eval sets · multi-agent pipelines · Modal GPUs</sub>
+- **Spec first.** I write the spec and the acceptance tests, coding agents do the typing, and I review every diff before it merges.
+- **Evals before prompts.** I built an eval set for an LLM scorer before touching the prompt, then moved recall from **17% to 30%**.
+- **Latency and cost are features.** That same pipeline runs at **1.5 s** median latency and about **$0.40** of model cost per streaming hour.
+- **Agents only where they earn it.** [QuantForge](https://github.com/rehanmollick/quantforge) uses a 6-agent pipeline. [Her Baseline](https://github.com/rehanmollick/her-baseline) uses a tested rule set, because a classifier would have been the wrong tool.
+- **Tests are the product.** 1,000+ tests on a client build, Playwright and accessibility checks in CI on Her Baseline.
 
-<h3 align="center">Wins</h3>
+### Stack
+
+<img src="https://skillicons.dev/icons?i=ts,python,react,nextjs,fastapi,postgres,supabase,redis,docker,tailwind&theme=dark&perline=12" height="36" alt="stack" />
+
+<sub>AI: Claude and Gemini APIs · RAG · eval sets · multi-agent pipelines · Modal GPUs</sub>
 
 <p align="center">
-🥇 <b>1st place, Hack the Waveform</b> · Sensor Bio x Silicon Hills Project · <a href="https://github.com/rehanmollick/her-baseline">Her Baseline</a><br/>
-🧠 <b>Most Creative</b> · Texas Claude Builder Club Hackathon<br/>
-◎ <b>MLH Solana grant</b> · Major League Hacking<br/>
-🍎 <b>Swift Student Challenge winner</b> · Apple
+Pinned repos below are the code. Demos and write-ups at <a href="https://rehanmd.tech">rehanmd.tech</a>
 </p>
-
-**Pinned repos are what I have been building lately.** More at [rehanmd.tech](https://rehanmd.tech)
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rehanmollick/rehanmollick/output/github-snake-dark.svg" />
