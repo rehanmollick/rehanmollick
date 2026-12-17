@@ -8,12 +8,8 @@
 </p>
 
 <p align="center">
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=rehanmollick&show_icons=true&hide_title=true&hide_rank=true&bg_color=0d1117&title_color=E8842B&icon_color=BF5700&text_color=c9d1d9&border_color=30363d" alt="GitHub stats" />
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=rehanmollick&show_icons=true&hide_title=true&hide_rank=true&hide=stars,issues&bg_color=0d1117&title_color=E8842B&icon_color=BF5700&text_color=c9d1d9&border_color=30363d" alt="GitHub stats" />
 <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rehanmollick&layout=compact&langs_count=6&bg_color=0d1117&title_color=E8842B&icon_color=BF5700&text_color=c9d1d9&border_color=30363d" alt="Top languages" />
-</p>
-
-<p align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rehanmollick&bg_color=0d1117&color=E8842B&line=BF5700&point=ffffff&area=true&hide_border=true" alt="Activity graph" />
 </p>
 
 <p align="center">
