@@ -34,7 +34,7 @@ Applied AI is where I go deepest: LLM pipelines, agents, RAG, and the evals and 
 <tr><td><img src="https://skillicons.dev/icons?i=postgres,supabase,redis&theme=dark" height="22" alt="" /><br/><b>Postgres, Supabase, Redis</b></td><td>Trevlyn runs on PostGIS with background job queues. SQLite where local-first fits better.</td></tr>
 <tr><td><img src="https://skillicons.dev/icons?i=react,androidstudio&theme=dark" height="22" alt="" /><br/><b>React Native, mobile</b></td><td>A Bluetooth networking app, a native Android bridge in Java, and the IEX Devs client app.</td></tr>
 <tr><td><img src="https://skillicons.dev/icons?i=docker,cloudflare,githubactions&theme=dark" height="22" alt="" /><br/><b>Docker, Cloudflare, CI</b></td><td>Playwright and accessibility checks on every push. Serverless GPUs on Modal for model inference.</td></tr>
-<tr><td><b>AI tooling</b></td><td>Claude Code with custom skills, subagents and MCP servers. Claude and Gemini APIs, RAG, eval sets and agent pipelines in products.</td></tr>
+<tr><td><b>AI tooling</b></td><td>Claude Code with custom skills, subagents and MCP servers, driven by written specs and scheduled background agents. Every change is gated by tests: unit suites, Playwright end-to-end runs and CI on each push, plus eval sets for anything LLM-based. Claude and Gemini APIs, RAG and agent pipelines in products.</td></tr>
 </table>
 
 <h3 align="center">Wins</h3>
