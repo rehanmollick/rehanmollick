@@ -31,6 +31,9 @@ Applied AI is where I go deepest: LLM pipelines, agents, RAG, and the evals and 
 </tr>
 </table>
 
+<sub><b>Stack:</b> TypeScript · Python · React · Next.js · FastAPI · Postgres · Supabase · Redis · Docker<br/>
+<b>AI:</b> Claude and Gemini APIs · RAG · eval sets · multi-agent pipelines · Modal GPUs</sub>
+
 <h3 align="center">Wins</h3>
 
 <p align="center">
