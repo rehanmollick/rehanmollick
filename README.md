@@ -4,50 +4,24 @@
 </p>
 
 <p align="center">
-I ship across the stack: browser extensions, backends, mobile apps, and real-time systems.<br/>
-Applied AI is where I go deepest: LLM pipelines, agents, RAG, and the evals and tests that make them hold up in production.
+<b>Software Engineer</b> @ <a href="https://bettercampus.com">BetterCampus</a> (2M+ students) · <a href="https://iexdevs.com">IEX Devs</a> · Co-founder &amp; CTO @ <a href="https://trevlyn.ai">Trevlyn</a>
 </p>
-
-<table>
-<tr>
-<td><b><a href="https://bettercampus.com">BetterCampus</a></b><br/><sub>Software Engineer · Oct 2026 to now</sub></td>
-<td>Chrome extension used by <b>2M+ students</b>. <b>60 PRs merged so far</b>, across the whole product.</td>
-</tr>
-<tr>
-<td><b><a href="https://iexdevs.com">IEX Devs</a></b><br/><sub>Software Engineer</sub></td>
-<td>UT Austin dev org. Current build: a <b>HIPAA-compliant mobile app</b> for a health client.</td>
-</tr>
-<tr>
-<td><b><a href="https://trevlyn.ai">Trevlyn</a></b><br/><sub>Co-founder &amp; CTO</sub></td>
-<td>Flood-risk score for any U.S. address from <b>6 federal datasets</b>. Sole engineer.</td>
-</tr>
-<tr>
-<td><b>Freelance</b><br/><sub>Client work</sub></td>
-<td>Real-time Twitch <b>chat-to-highlights</b> tool for a client.</td>
-</tr>
-<tr>
-<td><b>Applied AI</b><br/><sub>Across projects</sub></td>
-<td>An eval set that lifted an LLM scorer's recall from <b>17% to 30%</b>, a <a href="https://github.com/rehanmollick/quantforge">6-agent pipeline</a>, and a <a href="https://github.com/rehanmollick/NeuroDesignV2">RAG app on Modal GPUs</a>.</td>
-</tr>
-</table>
-
-<sub><b>Stack:</b> TypeScript · Python · React · Next.js · FastAPI · Postgres · Supabase · Redis · Docker<br/>
-<b>AI:</b> Claude and Gemini APIs · RAG · eval sets · multi-agent pipelines · Modal GPUs</sub>
-
-<h3 align="center">Wins</h3>
 
 <p align="center">
-🥇 <b>1st place, Hack the Waveform</b> · Sensor Bio x Silicon Hills Project · <a href="https://github.com/rehanmollick/her-baseline">Her Baseline</a><br/>
-🧠 <b>Most Creative</b> · Texas Claude Builder Club Hackathon<br/>
-◎ <b>MLH Solana grant</b> · Major League Hacking<br/>
-🍎 <b>Swift Student Challenge winner</b> · Apple
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=rehanmollick&show_icons=true&hide_title=true&hide_rank=true&include_all_commits=true&bg_color=0d1117&title_color=E8842B&icon_color=BF5700&text_color=c9d1d9&border_color=30363d" alt="GitHub stats" />
+<img height="165" src="https://streak-stats.demolab.com?user=rehanmollick&background=0d1117&ring=BF5700&fire=E8842B&currStreakLabel=E8842B&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e&border=30363d&stroke=30363d" alt="Streak" />
 </p>
 
-**Pinned repos are what I have been building lately.** More at [rehanmd.tech](https://rehanmd.tech)
+<p align="center">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rehanmollick&bg_color=0d1117&color=E8842B&line=BF5700&point=ffffff&area=true&hide_border=true&custom_title=Contributions,%20last%2031%20days" alt="Activity graph" />
+</p>
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rehanmollick/rehanmollick/output/github-snake-dark.svg" />
-<img width="100%" src="https://raw.githubusercontent.com/rehanmollick/rehanmollick/output/github-snake.svg" alt="Snake eating my contributions" />
-</picture>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=ts,python,react,nextjs,fastapi,postgres,supabase,redis,docker,tailwind&theme=dark&perline=12" height="36" alt="stack" />
+</p>
+
+<p align="center">
+Pinned repos below are the code. Demos and write-ups at <a href="https://rehanmd.tech">rehanmd.tech</a>
+</p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:E8842B,50:BF5700,100:5C2A00&height=90&section=footer" alt="footer" />
