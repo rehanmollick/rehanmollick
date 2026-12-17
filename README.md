@@ -31,8 +31,10 @@ Applied AI is where I go deepest: LLM pipelines, agents, RAG, and the evals and 
 </tr>
 </table>
 
+<p align="center">
 <sub><b>Stack:</b> TypeScript · Python · React · Next.js · FastAPI · Postgres · Supabase · Redis · Docker<br/>
 <b>AI:</b> Claude and Gemini APIs · RAG · eval sets · multi-agent pipelines · Modal GPUs</sub>
+</p>
 
 <h3 align="center">Wins</h3>
 
@@ -43,7 +45,9 @@ Applied AI is where I go deepest: LLM pipelines, agents, RAG, and the evals and 
 🍎 <b>Swift Student Challenge winner</b> · Apple
 </p>
 
-**Pinned repos are what I have been building lately.** More at [rehanmd.tech](https://rehanmd.tech)
+<p align="center">
+<b>Pinned repos are what I have been building lately.</b> More at <a href="https://rehanmd.tech">rehanmd.tech</a>
+</p>
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rehanmollick/rehanmollick/output/github-snake-dark.svg" />
