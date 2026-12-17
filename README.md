@@ -17,7 +17,7 @@ Applied AI is where I go deepest: LLM pipelines, agents, RAG, and the evals and 
 | **IEX Devs** <br/><sub>Software Engineer · dev agency</sub> | Client builds at a dev agency. Current: a **HIPAA-compliant mobile app** for a health client. |
 | **[Trevlyn](https://trevlyn.ai)** <br/><sub>Co-founder & CTO</sub> | Flood-risk score for any U.S. address from **6 federal datasets**. Sole engineer. |
 | **Freelance** <br/><sub>Client work</sub> | Real-time Twitch **chat-to-highlights** tool for a client. |
-| **Applied AI** <br/><sub>Across projects</sub> | An eval set that lifted an LLM scorer's recall from **17% to 30%**, a [6-agent pipeline](https://github.com/rehanmollick/mgyBuildathon), and a [RAG app on Modal GPUs](https://github.com/rehanmollick/NeuroDesignV2). |
+| **Applied AI** <br/><sub>Across projects</sub> | An eval set that lifted an LLM scorer's recall from **17% to 30%**, a [6-agent pipeline](https://github.com/rehanmollick/quantforge), and a [RAG app on Modal GPUs](https://github.com/rehanmollick/NeuroDesignV2). |
 
 <h3 align="center">Wins</h3>
 
