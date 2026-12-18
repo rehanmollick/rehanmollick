@@ -1,5 +1,5 @@
 <p align="center">
-<img width="100%" src="assets/banner.svg" alt="Md Rehan Mollick, Software Engineer, CS at UT Austin" />
+<img width="100%" src="assets/banner-wave.svg" alt="Md Rehan Mollick, Software Engineer, CS at UT Austin" />
 <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=17&duration=2800&pause=900&center=true&vCenter=true&width=620&height=30&color=58A6FF&lines=Software+Engineer+%40+BetterCampus;Building+client+apps+%40+IEX+Devs;Co-founder+%26+CTO+%40+Trevlyn;LLM+pipelines%2C+agents%2C+evals" alt="typing" />
 </p>
 
